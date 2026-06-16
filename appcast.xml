@@ -6,6 +6,21 @@
         <description>Most recent updates to Locute</description>
         <language>cs</language>
         <item>
+            <title>Verze 1.1.0</title>
+            <pubDate>Tue, 16 Jun 2026 06:40:31 +0000</pubDate>
+            <sparkle:version>1781591989</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+Nová verze Locute.
+]]></description>
+            <enclosure
+                url="https://github.com/Zdenctorm/locute/releases/download/v1.1.0/Locute-1.1.0.dmg"
+                length="22584716"
+                type="application/octet-stream"
+                sparkle:edSignature="MN3d3GP8TajK8ajqWmir3dpQdFDPb1ngpeghIgWIggYHTmCnNuT7NP76WK++B5bQqXGqmo63ThchRdNfXIy8Cg==" />
+        </item>
+        <item>
             <title>Verze 1.0.0</title>
             <pubDate>Tue, 19 May 2026 16:47:13 +0000</pubDate>
             <sparkle:version>1779209196</sparkle:version>
@@ -20,6 +35,5 @@ Nová verze Locute.
                 type="application/octet-stream"
                 sparkle:edSignature="HpYaE2V1xgChEjDRj9yl3nXCROaeWT57U/Q7pYVyOsGJqs9KsCt8hutoiCZI4MXrIJpPITqTaCq8phJrBFtjDA==" />
         </item>
-
     </channel>
 </rss>
