@@ -586,7 +586,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
                     targetAppBundleID: targetApp?.bundleIdentifier
                 )
 
-                let finalText: String
+                var finalText: String
                 if PostProcessingPreference.isEnabled, await postProcessingEngine.isLoaded {
                     let processed: String? = await withTaskGroup(of: String?.self) { group in
                         group.addTask { [weak self] in
