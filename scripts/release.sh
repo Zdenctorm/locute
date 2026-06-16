@@ -59,7 +59,9 @@ PROJECT="${ROOT_DIR}/Locute.xcodeproj/project.pbxproj"
 
 echo "Bumped to version ${VERSION} (build ${BUILD_NUMBER})"
 
-# Build + DMG via existing scripts.
+# Build + DMG via existing scripts. Release uses unsigned local build (CODE_SIGNING_ALLOWED=NO);
+# Sparkle signs the DMG with EdDSA. Developer ID + notarization is sign_and_notarize.sh.
+export ALLOW_UNVERIFIED_LOCAL_BUILD=1
 "${ROOT_DIR}/scripts/build_release.sh"
 
 DMG_PATH="${ROOT_DIR}/dist/Locute.dmg"
